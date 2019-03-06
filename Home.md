@@ -1,5 +1,18 @@
-## Markdown 문법 사용하는법
+## 1.지난 시간 배웠던 소스코드 ( Hello World )
 
- * 자주 사용되는 아이콘을 숙지 하자
- * 공부한 후 내용을 정리하는 습관을 가지자
- * 무한 반복을 통해 빠른시간 습득 할 수 있도록 노력하자
+```
+public class HelloWorld {
+	public static void main(String[] args) {
+		System.out.println("Hello World");
+	}
+}
+```
+
+
+## 2.위키로 자료 정리 하는 법과 Github 사용법
+
+ * [Github]( https://github.com) 아이디 만들기 
+
+ * **Wiki** 로 자료 정리 하는 방법
+
+
